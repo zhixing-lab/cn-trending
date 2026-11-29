@@ -183,7 +183,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 1038
+  "seconds": 1038,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -283,6 +284,23 @@
    "batch": false,
    "is_new": false,
    "days": 12
+  },
+  {
+   "repo": "zxsos/HGhubX",
+   "url": "https://github.com/zxsos/HGhubX",
+   "desc": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+   "language": "TypeScript",
+   "lang_color": "#3178c6",
+   "stars": 5953,
+   "forks": 3185,
+   "period_stars": 5953,
+   "created": "2026-11-09",
+   "age_days": 19.6,
+   "per_day": 304.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 9
   },
   {
    "repo": "JenkinWoo/sheeridVerify",
