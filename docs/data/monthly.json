@@ -1,42 +1,17 @@
 {
  "since": "monthly",
- "date": "2026-12-01",
- "generated_at": "2026-12-01T12:06+00:00",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T13:30+00:00",
  "first_run": false,
  "coverage": {
   "pages": 834,
   "ok": 834,
   "failed": [],
   "nonempty_lang_pages": 20,
-  "overall_count": 21,
-  "only_in_lang_pages": 60,
+  "overall_count": 20,
+  "only_in_lang_pages": 59,
   "full_sweep": true,
-  "seconds": 211,
-  "tracked": {
-   "min_stars": 100,
-   "scanned": 458792,
-   "tracked": 44007,
-   "queries": 5580,
-   "complete": false,
-   "seconds": 19204,
-   "problems": [],
-   "unfinished": 17,
-   "readme": {
-    "checked": 300,
-    "added": 2,
-    "by_issues": 0,
-    "errors": 0,
-    "candidates": 33051,
-    "stopped": "",
-    "min_gain": 116,
-    "total": 198
-   },
-   "days": 13,
-   "need_day": "2026-11-01",
-   "ready": false,
-   "ready_on": "2026-12-19",
-   "added": 0
-  }
+  "seconds": 212
  },
  "repos": [
   {
@@ -45,14 +20,11 @@
    "desc": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 192247,
-   "forks": 13435,
-   "period_stars": 6673,
-   "src": [
-    "trending"
-   ],
+   "stars": 192531,
+   "forks": 13446,
+   "period_stars": 6690,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "AstrBotDevs/AstrBot",
@@ -60,14 +32,11 @@
    "desc": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 47789,
-   "forks": 3711,
-   "period_stars": 2760,
-   "src": [
-    "trending"
-   ],
+   "stars": 47860,
+   "forks": 3726,
+   "period_stars": 2579,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "ruanyf/weekly",
@@ -75,14 +44,11 @@
    "desc": "科技爱好者周刊，每周五发布",
    "language": "",
    "lang_color": "",
-   "stars": 109044,
-   "forks": 4601,
-   "period_stars": 1938,
-   "src": [
-    "trending"
-   ],
+   "stars": 109136,
+   "forks": 4603,
+   "period_stars": 1932,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "xiaojieonly/Ehviewer_CN_SXJ",
@@ -90,14 +56,11 @@
    "desc": "ehviewer，用爱发电，快乐前行",
    "language": "C",
    "lang_color": "#555555",
-   "stars": 29748,
-   "forks": 795,
-   "period_stars": 1357,
-   "src": [
-    "trending"
-   ],
+   "stars": 29815,
+   "forks": 799,
+   "period_stars": 1352,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "krahets/hello-algo",
@@ -105,14 +68,11 @@
    "desc": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 132876,
-   "forks": 15625,
-   "period_stars": 1330,
-   "src": [
-    "trending"
-   ],
+   "stars": 132941,
+   "forks": 15628,
+   "period_stars": 1329,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "Anduin2017/HowToCook",
@@ -120,14 +80,11 @@
    "desc": "Programmer's guide about how to cook at home.",
    "language": "",
    "lang_color": "",
-   "stars": 104429,
-   "forks": 11243,
-   "period_stars": 1197,
-   "src": [
-    "trending"
-   ],
+   "stars": 104493,
+   "forks": 11246,
+   "period_stars": 1210,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "aoaostar/legado",
@@ -135,14 +92,11 @@
    "desc": "阅读APP书源",
    "language": "HTML",
    "lang_color": "#e34c26",
-   "stars": 8135,
-   "forks": 349,
-   "period_stars": 1076,
-   "src": [
-    "trending"
-   ],
+   "stars": 8177,
+   "forks": 354,
+   "period_stars": 1075,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "maotoumao/MusicFree",
@@ -150,14 +104,11 @@
    "desc": "插件化、定制化、无广告的免费音乐播放器",
    "language": "TypeScript",
    "lang_color": "#3178c6",
-   "stars": 28975,
-   "forks": 2064,
-   "period_stars": 985,
-   "src": [
-    "trending"
-   ],
+   "stars": 29002,
+   "forks": 2067,
+   "period_stars": 965,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "hiroi-sora/Umi-OCR",
@@ -165,14 +116,11 @@
    "desc": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 49129,
-   "forks": 4809,
-   "period_stars": 955,
-   "src": [
-    "trending"
-   ],
+   "stars": 49160,
+   "forks": 4811,
+   "period_stars": 960,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
@@ -180,29 +128,11 @@
    "desc": "提供多款 Shadowrocket 规则，拥有强劲的广告过滤功能。每日 8 时重新构建规则。",
    "language": "",
    "lang_color": "",
-   "stars": 32537,
-   "forks": 2148,
-   "period_stars": 925,
-   "src": [
-    "trending"
-   ],
+   "stars": 32572,
+   "forks": 2152,
+   "period_stars": 916,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "MaaAssistantArknights/MaaAssistantArknights",
-   "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
-   "desc": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
-   "language": "C++",
-   "lang_color": "#f34b7d",
-   "stars": 24870,
-   "forks": 2992,
-   "period_stars": 786,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "ScottSloan/Bili23-Downloader",
@@ -210,29 +140,11 @@
    "desc": "开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 9532,
-   "forks": 683,
-   "period_stars": 771,
-   "src": [
-    "trending"
-   ],
+   "stars": 9555,
+   "forks": 685,
+   "period_stars": 774,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "XIU2/CloudflareSpeedTest",
-   "url": "https://github.com/XIU2/CloudflareSpeedTest",
-   "desc": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~",
-   "language": "Go",
-   "lang_color": "#00ADD8",
-   "stars": 30384,
-   "forks": 5591,
-   "period_stars": 764,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "d2l-ai/d2l-zh",
@@ -240,29 +152,35 @@
    "desc": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 82838,
-   "forks": 12482,
-   "period_stars": 757,
-   "src": [
-    "trending"
-   ],
+   "stars": 82869,
+   "forks": 12484,
+   "period_stars": 770,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
-   "repo": "langbot-app/LangBot",
-   "url": "https://github.com/langbot-app/LangBot",
-   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-   "language": "Python",
-   "lang_color": "#3572A5",
-   "stars": 19301,
-   "forks": 1735,
-   "period_stars": 740,
-   "src": [
-    "trending"
-   ],
+   "repo": "XIU2/CloudflareSpeedTest",
+   "url": "https://github.com/XIU2/CloudflareSpeedTest",
+   "desc": "🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~",
+   "language": "Go",
+   "lang_color": "#00ADD8",
+   "stars": 30421,
+   "forks": 5595,
+   "period_stars": 760,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "MaaAssistantArknights/MaaAssistantArknights",
+   "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+   "desc": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
+   "language": "C++",
+   "lang_color": "#f34b7d",
+   "stars": 24900,
+   "forks": 2993,
+   "period_stars": 753,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "xifangczy/cat-catch",
@@ -270,14 +188,23 @@
    "desc": "猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 23315,
-   "forks": 2020,
-   "period_stars": 733,
-   "src": [
-    "trending"
-   ],
+   "stars": 23364,
+   "forks": 2024,
+   "period_stars": 735,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+   "language": "Python",
+   "lang_color": "#3572A5",
+   "stars": 19326,
+   "forks": 1737,
+   "period_stars": 727,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "Evil0ctal/Douyin_TikTok_Download_API",
@@ -285,14 +212,11 @@
    "desc": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 21655,
-   "forks": 3007,
-   "period_stars": 684,
-   "src": [
-    "trending"
-   ],
-   "is_new": true,
-   "days": 1
+   "stars": 21692,
+   "forks": 3015,
+   "period_stars": 679,
+   "is_new": false,
+   "days": 2
   },
   {
    "repo": "lxgw/LxgwWenKai",
@@ -300,14 +224,11 @@
    "desc": "An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 27294,
-   "forks": 667,
-   "period_stars": 641,
-   "src": [
-    "trending"
-   ],
+   "stars": 27325,
+   "forks": 668,
+   "period_stars": 640,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "iDvel/rime-ice",
@@ -315,14 +236,11 @@
    "desc": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
    "language": "Lua",
    "lang_color": "#000080",
-   "stars": 20465,
+   "stars": 20489,
    "forks": 1206,
-   "period_stars": 563,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 577,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "zhayujie/CowAgent",
@@ -330,29 +248,11 @@
    "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 48154,
-   "forks": 10455,
-   "period_stars": 547,
-   "src": [
-    "trending"
-   ],
+   "stars": 48175,
+   "forks": 10462,
+   "period_stars": 548,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "1c7/chinese-independent-developer",
-   "url": "https://github.com/1c7/chinese-independent-developer",
-   "desc": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
-   "language": "",
-   "lang_color": "",
-   "stars": 62393,
-   "forks": 5654,
-   "period_stars": 520,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 4
+   "days": 15
   },
   {
    "repo": "halo-dev/halo",
@@ -360,14 +260,11 @@
    "desc": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
    "language": "Java",
    "lang_color": "#b07219",
-   "stars": 40452,
-   "forks": 10313,
-   "period_stars": 460,
-   "src": [
-    "trending"
-   ],
+   "stars": 40461,
+   "forks": 10309,
+   "period_stars": 462,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "immersive-translate/immersive-translate",
@@ -375,14 +272,11 @@
    "desc": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
    "language": "",
    "lang_color": "",
-   "stars": 19921,
+   "stars": 19934,
    "forks": 1175,
-   "period_stars": 440,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 438,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "HIllya51/LunaTranslator",
@@ -390,14 +284,11 @@
    "desc": "视觉小说翻译器 / Visual Novel Translator",
    "language": "C++",
    "lang_color": "#f34b7d",
-   "stars": 14372,
-   "forks": 1197,
-   "period_stars": 438,
-   "src": [
-    "trending"
-   ],
+   "stars": 14386,
+   "forks": 1202,
+   "period_stars": 437,
    "is_new": false,
-   "days": 12
+   "days": 13
   },
   {
    "repo": "forthespada/CS-Books",
@@ -405,14 +296,11 @@
    "desc": "🔥🔥超过1000本的计算机经典书籍、个人笔记资料以及本人在各平台发表文章中所涉及的资源等。书籍资源包括C/C++、Java、Python、Go语言、数据结构与算法、操作系统、后端架构、计算机系统知识、数据库、计算机网络、设计模式、前端、汇编以及校招社招各种面经~",
    "language": "",
    "lang_color": "",
-   "stars": 28157,
-   "forks": 4152,
-   "period_stars": 413,
-   "src": [
-    "trending"
-   ],
+   "stars": 28162,
+   "forks": 4153,
+   "period_stars": 398,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "521xueweihan/GitHub520",
@@ -420,14 +308,11 @@
    "desc": "😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 30400,
-   "forks": 2774,
-   "period_stars": 393,
-   "src": [
-    "trending"
-   ],
+   "stars": 30411,
+   "forks": 2773,
+   "period_stars": 397,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "fanmingming/live",
@@ -435,14 +320,11 @@
    "desc": "✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 29033,
-   "forks": 4237,
-   "period_stars": 365,
-   "src": [
-    "trending"
-   ],
+   "stars": 29049,
+   "forks": 4238,
+   "period_stars": 370,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "timqian/chinese-independent-blogs",
@@ -450,14 +332,11 @@
    "desc": "中文独立博客列表",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 24632,
-   "forks": 2807,
-   "period_stars": 320,
-   "src": [
-    "trending"
-   ],
+   "stars": 24646,
+   "forks": 2809,
+   "period_stars": 324,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "RapidAI/RapidOCR",
@@ -465,14 +344,11 @@
    "desc": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 8677,
+   "stars": 8691,
    "forks": 788,
-   "period_stars": 301,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 303,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "gaotianliuyun/gao",
@@ -480,14 +356,11 @@
    "desc": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 8339,
+   "stars": 8347,
    "forks": 2744,
-   "period_stars": 288,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 285,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "wanglin2/mind-map",
@@ -495,14 +368,11 @@
    "desc": "SimpleMindMap（思绪思维导图）：一个强大的思维导图。A powerful mind map.",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 13116,
+   "stars": 13130,
    "forks": 1703,
-   "period_stars": 256,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 262,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "jaywcjlove/linux-command",
@@ -510,74 +380,11 @@
    "desc": "Linux命令大全搜索工具，内容包含Linux命令手册、详解、学习、搜集。 https://git.io/linux",
    "language": "Markdown",
    "lang_color": "#083fa1",
-   "stars": 37369,
-   "forks": 6583,
-   "period_stars": 239,
-   "src": [
-    "trending"
-   ],
+   "stars": 37388,
+   "forks": 6581,
+   "period_stars": 242,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "lionsoul2014/ip2region",
-   "url": "https://github.com/lionsoul2014/ip2region",
-   "desc": "Ip2region is an offline IP-to-Region localization library and IP data management framework with both IPv4 and IPv6 supports, 10-microsecond level query efficiency, xdb search client for many programming languages",
-   "language": "Go",
-   "lang_color": "#00ADD8",
-   "stars": 20006,
-   "forks": 3120,
-   "period_stars": 234,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "OI-wiki/OI-wiki",
-   "url": "https://github.com/OI-wiki/OI-wiki",
-   "desc": "🌟 Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法）",
-   "language": "TypeScript",
-   "lang_color": "#3178c6",
-   "stars": 27255,
-   "forks": 4699,
-   "period_stars": 231,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "LorisYounger/VPet",
-   "url": "https://github.com/LorisYounger/VPet",
-   "desc": "虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序",
-   "language": "C#",
-   "lang_color": "#7355dd",
-   "stars": 7327,
-   "forks": 715,
-   "period_stars": 223,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "fmz200/wool_scripts",
-   "url": "https://github.com/fmz200/wool_scripts",
-   "desc": "收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。",
-   "language": "Vim Snippet",
-   "lang_color": "#199f4b",
-   "stars": 6076,
-   "forks": 338,
-   "period_stars": 221,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "higress-group/higress",
@@ -585,29 +392,47 @@
    "desc": "🤖 AI Gateway | AI Native API Gateway",
    "language": "Go",
    "lang_color": "#00ADD8",
-   "stars": 9893,
-   "forks": 1414,
-   "period_stars": 218,
-   "src": [
-    "trending"
-   ],
+   "stars": 9907,
+   "forks": 1415,
+   "period_stars": 228,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
-   "repo": "ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
-   "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
-   "desc": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。",
-   "language": "JavaScript",
-   "lang_color": "#f1e05a",
-   "stars": 36169,
-   "forks": 5813,
-   "period_stars": 215,
-   "src": [
-    "trending"
-   ],
+   "repo": "OI-wiki/OI-wiki",
+   "url": "https://github.com/OI-wiki/OI-wiki",
+   "desc": "🌟 Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法）",
+   "language": "TypeScript",
+   "lang_color": "#3178c6",
+   "stars": 27257,
+   "forks": 4699,
+   "period_stars": 221,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "fmz200/wool_scripts",
+   "url": "https://github.com/fmz200/wool_scripts",
+   "desc": "收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。",
+   "language": "Vim Snippet",
+   "lang_color": "#199f4b",
+   "stars": 6083,
+   "forks": 340,
+   "period_stars": 219,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "LorisYounger/VPet",
+   "url": "https://github.com/LorisYounger/VPet",
+   "desc": "虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序",
+   "language": "C#",
+   "lang_color": "#7355dd",
+   "stars": 7334,
+   "forks": 714,
+   "period_stars": 212,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "soybeanjs/soybean-admin",
@@ -615,14 +440,11 @@
    "desc": "A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, TypeScript, Pinia, NaiveUI and UnoCSS. 一个清新优雅、高颜值且功能强大的后台管理模板，基于最新的前端技术栈，包括 Vue3, Vite8, TypeScript, Pinia, NaiveUI 和 UnoCSS。",
    "language": "TypeScript",
    "lang_color": "#3178c6",
-   "stars": 15389,
-   "forks": 2554,
-   "period_stars": 209,
-   "src": [
-    "trending"
-   ],
+   "stars": 15398,
+   "forks": 2553,
+   "period_stars": 195,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "knownsec/404StarLink",
@@ -630,14 +452,23 @@
    "desc": "404StarLink - 推荐优质、有意义、有趣、坚持维护的安全开源项目",
    "language": "",
    "lang_color": "",
-   "stars": 11600,
-   "forks": 987,
-   "period_stars": 191,
-   "src": [
-    "trending"
-   ],
+   "stars": 11607,
+   "forks": 988,
+   "period_stars": 188,
    "is_new": false,
-   "days": 8
+   "days": 9
+  },
+  {
+   "repo": "ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+   "url": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way",
+   "desc": "本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 36168,
+   "forks": 5813,
+   "period_stars": 187,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "qjfoidnh/BaiduPCS-Go",
@@ -645,14 +476,11 @@
    "desc": "iikira/BaiduPCS-Go原版基础上集成了分享链接/秒传链接转存功能",
    "language": "Go",
    "lang_color": "#00ADD8",
-   "stars": 6034,
+   "stars": 6039,
    "forks": 723,
-   "period_stars": 186,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 185,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "xfangfang/wiliwili",
@@ -660,14 +488,11 @@
    "desc": "第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上",
    "language": "C++",
    "lang_color": "#f34b7d",
-   "stars": 5795,
-   "forks": 302,
-   "period_stars": 176,
-   "src": [
-    "trending"
-   ],
+   "stars": 5806,
+   "forks": 303,
+   "period_stars": 173,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "Moriafly/SaltPlayerSource",
@@ -675,14 +500,59 @@
    "desc": "A multi-platform local music player in continuous development since 2020, serving over one million users. This repository is used for issue tracking and official Android package releases.",
    "language": "",
    "lang_color": "",
-   "stars": 7733,
+   "stars": 7740,
    "forks": 232,
-   "period_stars": 175,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 173,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "lizhipay/acg-faka",
+   "url": "https://github.com/lizhipay/acg-faka",
+   "desc": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
+   "language": "PHP",
+   "lang_color": "#4F5D95",
+   "stars": 5993,
+   "forks": 1159,
+   "period_stars": 163,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "whyour/qinglong",
+   "url": "https://github.com/whyour/qinglong",
+   "desc": "支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, Typescript）",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 20137,
+   "forks": 3228,
+   "period_stars": 161,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "Infrasys-AI/AISystem",
+   "url": "https://github.com/Infrasys-AI/AISystem",
+   "desc": "AISystem 主要是指AI系统，包括AI芯片、AI编译器、AI推理和训练框架等AI全栈底层技术",
+   "language": "Jupyter Notebook",
+   "lang_color": "#DA5B0B",
+   "stars": 18239,
+   "forks": 2519,
+   "period_stars": 160,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "nilaoda/N_m3u8DL-RE",
+   "url": "https://github.com/nilaoda/N_m3u8DL-RE",
+   "desc": "Cross-Platform, modern and powerful stream downloader for MPD/M3U8/ISM. English/简体中文/繁體中文.",
+   "language": "C#",
+   "lang_color": "#7355dd",
+   "stars": 9159,
+   "forks": 901,
+   "period_stars": 156,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "vastsa/FileCodeBox",
@@ -691,133 +561,10 @@
    "language": "Python",
    "lang_color": "#3572A5",
    "stars": 8832,
-   "forks": 1094,
-   "period_stars": 171,
-   "src": [
-    "trending"
-   ],
+   "forks": 1097,
+   "period_stars": 155,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "whyour/qinglong",
-   "url": "https://github.com/whyour/qinglong",
-   "desc": "支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, Typescript）",
-   "language": "JavaScript",
-   "lang_color": "#f1e05a",
-   "stars": 20133,
-   "forks": 3227,
-   "period_stars": 170,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "gdy666/lucky",
-   "url": "https://github.com/gdy666/lucky",
-   "desc": "软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser",
-   "language": "Go",
-   "lang_color": "#00ADD8",
-   "stars": 8424,
-   "forks": 753,
-   "period_stars": 164,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "Infrasys-AI/AISystem",
-   "url": "https://github.com/Infrasys-AI/AISystem",
-   "desc": "AISystem 主要是指AI系统，包括AI芯片、AI编译器、AI推理和训练框架等AI全栈底层技术",
-   "language": "Jupyter Notebook",
-   "lang_color": "#DA5B0B",
-   "stars": 18237,
-   "forks": 2519,
-   "period_stars": 162,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "lizhipay/acg-faka",
-   "url": "https://github.com/lizhipay/acg-faka",
-   "desc": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
-   "language": "PHP",
-   "lang_color": "#4F5D95",
-   "stars": 5988,
-   "forks": 1159,
-   "period_stars": 161,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "XayahSuSuSu/Android-DataBackup",
-   "url": "https://github.com/XayahSuSuSu/Android-DataBackup",
-   "desc": "DataBackup for Android 7.0+",
-   "language": "Kotlin",
-   "lang_color": "#A97BFF",
-   "stars": 7651,
-   "forks": 348,
-   "period_stars": 157,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "nilaoda/N_m3u8DL-RE",
-   "url": "https://github.com/nilaoda/N_m3u8DL-RE",
-   "desc": "Cross-Platform, modern and powerful stream downloader for MPD/M3U8/ISM. English/简体中文/繁體中文.",
-   "language": "C#",
-   "lang_color": "#7355dd",
-   "stars": 9153,
-   "forks": 901,
-   "period_stars": 154,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "RayWangQvQ/BiliBiliToolPro",
-   "url": "https://github.com/RayWangQvQ/BiliBiliToolPro",
-   "desc": "B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部署方式。全面拥抱AI。敏感肌也能用。",
-   "language": "C#",
-   "lang_color": "#7355dd",
-   "stars": 9244,
-   "forks": 1922,
-   "period_stars": 151,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "ascoders/weekly",
-   "url": "https://github.com/ascoders/weekly",
-   "desc": "前端精读周刊。帮你理解最前沿、实用的技术。",
-   "language": "JavaScript",
-   "lang_color": "#f1e05a",
-   "stars": 31726,
-   "forks": 3264,
-   "period_stars": 149,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "pymumu/smartdns",
@@ -825,14 +572,47 @@
    "desc": "A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。",
    "language": "C",
    "lang_color": "#555555",
-   "stars": 11473,
+   "stars": 11483,
    "forks": 1254,
-   "period_stars": 142,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 153,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "gdy666/lucky",
+   "url": "https://github.com/gdy666/lucky",
+   "desc": "软硬路由公网神器,ipv6/ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser",
+   "language": "Go",
+   "lang_color": "#00ADD8",
+   "stars": 8429,
+   "forks": 754,
+   "period_stars": 153,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "XayahSuSuSu/Android-DataBackup",
+   "url": "https://github.com/XayahSuSuSu/Android-DataBackup",
+   "desc": "DataBackup for Android 7.0+",
+   "language": "Kotlin",
+   "lang_color": "#A97BFF",
+   "stars": 7659,
+   "forks": 348,
+   "period_stars": 149,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "RayWangQvQ/BiliBiliToolPro",
+   "url": "https://github.com/RayWangQvQ/BiliBiliToolPro",
+   "desc": "B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部署方式。全面拥抱AI。敏感肌也能用。",
+   "language": "C#",
+   "lang_color": "#7355dd",
+   "stars": 9246,
+   "forks": 1923,
+   "period_stars": 146,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "shadow1ng/fscan",
@@ -840,14 +620,23 @@
    "desc": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
    "language": "Go",
    "lang_color": "#00ADD8",
-   "stars": 14844,
+   "stars": 14848,
    "forks": 1966,
-   "period_stars": 137,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 136,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "ascoders/weekly",
+   "url": "https://github.com/ascoders/weekly",
+   "desc": "前端精读周刊。帮你理解最前沿、实用的技术。",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 31725,
+   "forks": 3263,
+   "period_stars": 136,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "xiaolincoder/CS-Base",
@@ -855,14 +644,11 @@
    "desc": "图解计算机网络、操作系统、计算机组成、数据库，共 1000 张图 + 50 万字，破除晦涩难懂的计算机基础知识，让天下没有难懂的八股文！🚀 在线阅读： https://xiaolincoding.com",
    "language": "",
    "lang_color": "",
-   "stars": 18647,
+   "stars": 18653,
    "forks": 2132,
-   "period_stars": 136,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 135,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "ccfos/nightingale",
@@ -870,14 +656,11 @@
    "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
    "language": "Go",
    "lang_color": "#00ADD8",
-   "stars": 13530,
-   "forks": 1806,
-   "period_stars": 127,
-   "src": [
-    "trending"
-   ],
+   "stars": 13541,
+   "forks": 1807,
+   "period_stars": 133,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "jitwxs/163MusicLyrics",
@@ -885,14 +668,11 @@
    "desc": "云音乐歌词获取处理工具【网易云、QQ音乐、汽水音乐】",
    "language": "C#",
    "lang_color": "#7355dd",
-   "stars": 4263,
-   "forks": 194,
+   "stars": 4267,
+   "forks": 195,
    "period_stars": 109,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "zizifn/edgetunnel",
@@ -900,14 +680,11 @@
    "desc": "Running V2ray inside edge/serverless runtime",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 9355,
-   "forks": 53011,
-   "period_stars": 103,
-   "src": [
-    "trending"
-   ],
+   "stars": 9356,
+   "forks": 53032,
+   "period_stars": 102,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "firerpa/lamda",
@@ -915,14 +692,11 @@
    "desc": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 8779,
+   "stars": 8786,
    "forks": 1191,
-   "period_stars": 103,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 101,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "wangrongding/wechat-bot",
@@ -930,14 +704,11 @@
    "desc": "🤖 Multi-platform IM AI Agent for Telegram, WhatsApp, Lark, and WeChat. Connects ChatGPT / Claude / Kimi / DeepSeek / Ollama / Pi for auto-replies, community analysis, contact management, and inactive-friend detection.",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 11575,
+   "stars": 11580,
    "forks": 1308,
-   "period_stars": 85,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 84,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "hanxinhao000/ZeroTermux",
@@ -945,14 +716,35 @@
    "desc": "",
    "language": "Java",
    "lang_color": "#b07219",
-   "stars": 3167,
-   "forks": 245,
-   "period_stars": 82,
-   "src": [
-    "trending"
-   ],
+   "stars": 3169,
+   "forks": 246,
+   "period_stars": 83,
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "yaklang/yakit",
+   "url": "https://github.com/yaklang/yakit",
+   "desc": "Cyber Security ALL-IN-ONE Platform",
+   "language": "TypeScript",
+   "lang_color": "#3178c6",
+   "stars": 7921,
+   "forks": 845,
+   "period_stars": 83,
+   "is_new": false,
+   "days": 15
+  },
+  {
+   "repo": "Semporia/TikTok-Unlock",
+   "url": "https://github.com/Semporia/TikTok-Unlock",
+   "desc": "TikTok 無需拔卡解鎖最新支援 iPhone &iPad 、TikTok&TikTok TestFlight，地區切換 、視頻發佈 、 live 直播 、點贊 評論、私信聊天等！",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 12280,
+   "forks": 838,
+   "period_stars": 79,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "jeequan/jeepay",
@@ -962,42 +754,9 @@
    "lang_color": "#b07219",
    "stars": 6573,
    "forks": 2045,
-   "period_stars": 80,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 78,
    "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "Semporia/TikTok-Unlock",
-   "url": "https://github.com/Semporia/TikTok-Unlock",
-   "desc": "TikTok 無需拔卡解鎖最新支援 iPhone &iPad 、TikTok&TikTok TestFlight，地區切換 、視頻發佈 、 live 直播 、點贊 評論、私信聊天等！",
-   "language": "JavaScript",
-   "lang_color": "#f1e05a",
-   "stars": 12281,
-   "forks": 839,
-   "period_stars": 80,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
-  },
-  {
-   "repo": "yaklang/yakit",
-   "url": "https://github.com/yaklang/yakit",
-   "desc": "Cyber Security ALL-IN-ONE Platform",
-   "language": "TypeScript",
-   "lang_color": "#3178c6",
-   "stars": 7922,
-   "forks": 845,
-   "period_stars": 80,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "XX-net/XX-Net",
@@ -1005,14 +764,11 @@
    "desc": "A proxy tool to bypass GFW.",
    "language": "Python",
    "lang_color": "#3572A5",
-   "stars": 33489,
-   "forks": 7471,
+   "stars": 33486,
+   "forks": 7470,
    "period_stars": 76,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "coolsnowwolf/lede",
@@ -1020,14 +776,11 @@
    "desc": "Lean's LEDE source",
    "language": "C",
    "lang_color": "#555555",
-   "stars": 31624,
-   "forks": 18979,
+   "stars": 31626,
+   "forks": 18973,
    "period_stars": 75,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "notionnext-org/NotionNext",
@@ -1035,14 +788,11 @@
    "desc": "Turn your Notion workspace into a fast, customizable website. Built with Next.js + Notion API, with multi-platform deployment and no self-hosted server required.",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 11931,
-   "forks": 14618,
+   "stars": 11935,
+   "forks": 14613,
    "period_stars": 68,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "go-musicfox/go-musicfox",
@@ -1050,14 +800,11 @@
    "desc": "go-musicfox是用Go写的又一款网易云音乐命令行客户端，支持UnblockNeteaseMusic、各种音质级别、lastfm、MPRIS、MacOS交互响应（睡眠暂停、蓝牙耳机连接断开响应、菜单栏控制等）...",
    "language": "Go",
    "lang_color": "#00ADD8",
-   "stars": 2670,
-   "forks": 176,
-   "period_stars": 63,
-   "src": [
-    "trending"
-   ],
+   "stars": 2675,
+   "forks": 177,
+   "period_stars": 67,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "PantsuDango/Dango-Translator",
@@ -1067,12 +814,9 @@
    "lang_color": "#3572A5",
    "stars": 8865,
    "forks": 569,
-   "period_stars": 60,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 58,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "layui/layui",
@@ -1080,14 +824,11 @@
    "desc": "一套遵循浏览器原生态开发模式的 Web UI 组件库。",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 30597,
-   "forks": 7331,
+   "stars": 30599,
+   "forks": 7333,
    "period_stars": 47,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "CarGuo/GSYVideoPlayer",
@@ -1095,14 +836,11 @@
    "desc": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
    "language": "Java",
    "lang_color": "#b07219",
-   "stars": 21539,
+   "stars": 21538,
    "forks": 4312,
-   "period_stars": 42,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 44,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "yangzongzhuan/RuoYi-Vue3",
@@ -1111,13 +849,10 @@
    "language": "Vue",
    "lang_color": "#41b883",
    "stars": 6827,
-   "forks": 2514,
+   "forks": 2512,
    "period_stars": 37,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "yangzongzhuan/RuoYi-Vue",
@@ -1125,14 +860,11 @@
    "desc": "🎉 (RuoYi)官方仓库 基于SpringBoot，Spring Security，JWT，Vue & Element 的前后端分离权限管理系统，同时提供了 Vue3 的版本",
    "language": "Java",
    "lang_color": "#b07219",
-   "stars": 3301,
+   "stars": 3303,
    "forks": 1727,
-   "period_stars": 33,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 35,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "antvis/X6",
@@ -1141,13 +873,10 @@
    "language": "TypeScript",
    "lang_color": "#3178c6",
    "stars": 6777,
-   "forks": 1899,
-   "period_stars": 32,
-   "src": [
-    "trending"
-   ],
+   "forks": 1898,
+   "period_stars": 33,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "zotero-chinese/styles",
@@ -1155,14 +884,23 @@
    "desc": "中文 CSL 样式 - Zotero 中文社区",
    "language": "XML",
    "lang_color": "#0060ac",
-   "stars": 6356,
+   "stars": 6357,
    "forks": 945,
    "period_stars": 26,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
+  },
+  {
+   "repo": "digoal/blog",
+   "url": "https://github.com/digoal/blog",
+   "desc": "AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog",
+   "language": "HTML",
+   "lang_color": "#e34c26",
+   "stars": 8615,
+   "forks": 1924,
+   "period_stars": 21,
+   "is_new": false,
+   "days": 15
   },
   {
    "repo": "qd-today/templates",
@@ -1171,28 +909,10 @@
    "language": "",
    "lang_color": "",
    "stars": 1644,
-   "forks": 338,
+   "forks": 337,
    "period_stars": 20,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 12
-  },
-  {
-   "repo": "digoal/blog",
-   "url": "https://github.com/digoal/blog",
-   "desc": "AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog",
-   "language": "HTML",
-   "lang_color": "#e34c26",
-   "stars": 8616,
-   "forks": 1924,
-   "period_stars": 20,
-   "src": [
-    "trending"
-   ],
-   "is_new": false,
-   "days": 14
+   "days": 13
   },
   {
    "repo": "toly1994328/FlutterUnit",
@@ -1200,14 +920,11 @@
    "desc": "All Platform Flutter Experience App",
    "language": "Dart",
    "lang_color": "#00B4AB",
-   "stars": 8844,
+   "stars": 8843,
    "forks": 1405,
-   "period_stars": 13,
-   "src": [
-    "trending"
-   ],
+   "period_stars": 12,
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "alibaba/fastjson2",
@@ -1215,14 +932,11 @@
    "desc": "🚄 FASTJSON2 is a Java JSON library with excellent performance.",
    "language": "Java",
    "lang_color": "#b07219",
-   "stars": 4432,
-   "forks": 636,
+   "stars": 4434,
+   "forks": 638,
    "period_stars": 11,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "oceanbase/miniob",
@@ -1230,14 +944,11 @@
    "desc": "MiniOB is a compact database that assists developers in understanding the fundamental workings of a database.",
    "language": "C++",
    "lang_color": "#f34b7d",
-   "stars": 4436,
-   "forks": 1628,
+   "stars": 4435,
+   "forks": 1627,
    "period_stars": 7,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   },
   {
    "repo": "pt-plugins/PT-Plugin-Plus",
@@ -1245,14 +956,11 @@
    "desc": "PT 助手 Plus，为 Microsoft Edge、Google Chrome、Firefox 浏览器插件（Web Extensions），主要用于辅助下载 PT 站的种子。",
    "language": "JavaScript",
    "lang_color": "#f1e05a",
-   "stars": 7765,
-   "forks": 882,
+   "stars": 7764,
+   "forks": 881,
    "period_stars": 7,
-   "src": [
-    "trending"
-   ],
    "is_new": false,
-   "days": 14
+   "days": 15
   }
  ]
 }
