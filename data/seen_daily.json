@@ -5,6 +5,12 @@
   "last": "2026-12-02",
   "new_on": "2026-12-02"
  },
+ "0x0funky/agent-sprite-forge": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "0xCoach/TaoSheng": {
   "days": 1,
   "first": "2026-12-01",
@@ -54,9 +60,9 @@
   "new_on": "2026-11-20"
  },
  "21stware/bowel": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-27",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "239LAN/AMLauncher": {
@@ -66,15 +72,15 @@
   "new_on": "2026-12-01"
  },
  "2dust/v2rayN": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "2dust/v2rayNG": {
-  "days": 8,
+  "days": 9,
   "first": "2026-11-22",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-22"
  },
  "303562915/unicanta": {
@@ -84,10 +90,10 @@
   "new_on": "2026-12-02"
  },
  "3441293738/creatorhub": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-22",
-  "last": "2026-11-26",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "3z9w/3z9wopt": {
   "days": 2,
@@ -96,9 +102,9 @@
   "new_on": "2026-11-22"
  },
  "4drian1/stargazer": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "521xueweihan/GitHub520": {
@@ -112,14 +118,14 @@
   "last": "2026-12-06"
  },
  "666ghj/MiroFish": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "7788dev/PandaTv": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "78/xiaozhi-esp32": {
@@ -191,9 +197,9 @@
   "new_on": "2026-11-28"
  },
  "AgenticOrgLab/ExecOrchestra": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-28",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "Airexplosion/openopq-client": {
@@ -203,9 +209,9 @@
   "new_on": "2026-11-29"
  },
  "AlkaidLab/foundation-sunshine": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-29",
-  "last": "2026-11-29",
+  "last": "2026-12-06",
   "new_on": "2026-11-29"
  },
  "Anankke/SSPanel-UIM": {
@@ -278,6 +284,12 @@
   "last": "2026-12-05",
   "new_on": "2026-11-29"
  },
+ "BilibiliSponsorBlock/plugin": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "Blueeeecho/EchoLingo": {
   "days": 1,
   "first": "2026-11-22",
@@ -327,15 +339,21 @@
   "new_on": "2026-12-01"
  },
  "CYQawa/YunX": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "CabbirdAP/Cabbird": {
-  "days": 3,
+  "days": 4,
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
+ },
+ "CabbirdAP/Kibo": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "CallMeGuLab/dsh-purge-safe": {
   "days": 8,
@@ -359,6 +377,12 @@
   "first": "2026-12-05",
   "last": "2026-12-05",
   "new_on": "2026-12-05"
+ },
+ "CharlesPikachu/musicdl": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "Chingyim/Clack-Clack": {
   "days": 5,
@@ -441,16 +465,16 @@
   "new_on": "2026-11-26"
  },
  "DEEIX-AI/Winc": {
-  "days": 9,
+  "days": 10,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "DIYgod/pinky": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-22",
-  "last": "2026-11-22",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "DRDRDRRDDRDR/huangguo-web": {
   "days": 1,
@@ -464,9 +488,9 @@
   "last": "2026-11-30"
  },
  "Dgkncn/g1-acq-plus": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-27",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "Dgkncn/google-qr-sms-auto-helper": {
@@ -482,9 +506,10 @@
   "new_on": "2026-11-21"
  },
  "DiningFactory/panda-vpn-pro": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-20",
-  "last": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "DiscoveryH2/wallpaper-engine-native": {
   "days": 4,
@@ -492,9 +517,9 @@
   "last": "2026-11-23"
  },
  "Donglai-Wang/scholar-board": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Dujltqzv/Some-Many-Books": {
@@ -502,21 +527,27 @@
   "first": "2026-11-20",
   "last": "2026-11-21"
  },
- "EVWD1337/NinebotDebug": {
+ "Duoasa/QuotaView": {
   "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
+ "EVWD1337/NinebotDebug": {
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Ebony-Vinyl/dsh-our-free-model": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Elaine-Lynn/GenTV": {
-  "days": 3,
+  "days": 4,
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "ElloboDK/KeyCat": {
@@ -549,9 +580,9 @@
   "new_on": "2026-12-01"
  },
  "Eynnzerr/TelemetryCleaner": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "FANzR-arch/Numerologist_skills": {
   "days": 3,
@@ -583,9 +614,9 @@
   "new_on": "2026-12-01"
  },
  "Fei-Craft/DS-Bot": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
  },
  "Fei2411/DS-Bot": {
@@ -595,9 +626,9 @@
   "new_on": "2026-11-21"
  },
  "Folkbench/folkbench": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "Forget-C/Jellyfish": {
@@ -613,9 +644,9 @@
   "new_on": "2026-11-28"
  },
  "Futureppo/fuck_baidunetdisk": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Fy1ng/Fy1Sync": {
@@ -661,9 +692,9 @@
   "new_on": "2026-12-02"
  },
  "GopeedLab/gopeed": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-29",
-  "last": "2026-11-29",
+  "last": "2026-12-06",
   "new_on": "2026-11-29"
  },
  "GordenSun/marble-drop-mv": {
@@ -684,9 +715,9 @@
   "last": "2026-11-23"
  },
  "HBAI-Ltd/Toonflow-app": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "HIllya51/LunaTranslator": {
   "days": 18,
@@ -699,9 +730,9 @@
   "last": "2026-11-21"
  },
  "HKUSTDial/Supervisor-Skills": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "HRuiCcc/RuiC-2D": {
   "days": 1,
@@ -716,9 +747,9 @@
   "new_on": "2026-11-21"
  },
  "HSSkyBoy/AppMarket": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "HZDavy/MoteDeck": {
@@ -728,9 +759,9 @@
   "new_on": "2026-12-02"
  },
  "Hao0321/Editkin": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-22",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Haozhe-Xing/agent_learning": {
@@ -758,9 +789,9 @@
   "new_on": "2026-12-01"
  },
  "Henglie/Evihcra": {
-  "days": 3,
+  "days": 4,
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "HeyChengC/wallstreet-explainer": {
@@ -776,9 +807,9 @@
   "new_on": "2026-11-29"
  },
  "HloongDev/Lumedesktop": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Hofknecht/SystemTrayMenu": {
@@ -812,9 +843,9 @@
   "new_on": "2026-11-27"
  },
  "Hut-hzf/ung220z-tool": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "HyNetworks/hysteria": {
   "days": 1,
@@ -823,9 +854,9 @@
   "new_on": "2026-11-28"
  },
  "INK-Q/agy-fast": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-28",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "Iam5tillLearning/OpenSource-Ai-Glasses": {
@@ -844,6 +875,12 @@
   "days": 16,
   "first": "2026-11-18",
   "last": "2026-12-06"
+ },
+ "JamesZBL/db-hospital-drug": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "Jane-xiaoer/xiaoer-wx-svg": {
   "days": 1,
@@ -921,9 +958,9 @@
   "new_on": "2026-11-27"
  },
  "JuneYaooo/rea-video": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "JunieXD/NextTodo": {
   "days": 2,
@@ -982,15 +1019,21 @@
   "new_on": "2026-12-02"
  },
  "Koimsurai/Arke": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
+ "Kylin010/tcpfit": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "LNPANDY/NX2Apple": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "LaoFeng-mouse/flyingmouse-format": {
   "days": 2,
@@ -1023,9 +1066,9 @@
   "new_on": "2026-12-01"
  },
  "Lee-xeo/Claude-Cage": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Leon-Ning-san/HomuraReader": {
   "days": 1,
@@ -1034,14 +1077,14 @@
   "new_on": "2026-12-02"
  },
  "LibreSpark/LibreTV": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Likely7/Veyra-NRVideo": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Lin-arm/GKD_subscription": {
   "days": 1,
@@ -1074,9 +1117,10 @@
   "new_on": "2026-12-02"
  },
  "Lordog/dive-into-llms": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-20",
-  "last": "2026-11-25"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "LorisYounger/VPet": {
   "days": 14,
@@ -1097,9 +1141,9 @@
   "new_on": "2026-12-02"
  },
  "LumineResearch/Lumine2": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "LunarXuan/image-prompt-reverse": {
@@ -1178,6 +1222,12 @@
   "last": "2026-11-25",
   "new_on": "2026-11-25"
  },
+ "MiaM1ku/uu-enhance": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "Minglink/dsh-infinite-gen-5": {
   "days": 1,
   "first": "2026-11-20",
@@ -1190,14 +1240,14 @@
   "new_on": "2026-12-02"
  },
  "Minireel/HGhub": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "MisaZhu/ewokos": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "Mladery/pojia-modifier": {
@@ -1225,15 +1275,15 @@
   "new_on": "2026-11-20"
  },
  "MrTangLuyao/sniplite": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-25",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "N3urda/hongguoTV": {
-  "days": 8,
+  "days": 9,
   "first": "2026-11-20",
-  "last": "2026-11-29"
+  "last": "2026-12-06"
  },
  "NANA7MI0/dsh-purge-go": {
   "days": 1,
@@ -1282,9 +1332,9 @@
   "last": "2026-11-25"
  },
  "Nwflower/Reims-Go": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-30",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "OI-wiki/OI-wiki": {
@@ -1309,6 +1359,12 @@
   "first": "2026-11-21",
   "last": "2026-11-30",
   "new_on": "2026-11-21"
+ },
+ "OneDragon-Anything/ZenlessZoneZero-OneDragon": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "Open-LLM-VTuber/Open-LLM-VTuber": {
   "days": 1,
@@ -1382,9 +1438,9 @@
   "new_on": "2026-11-21"
  },
  "Panniantong/Agent-Reach": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "PathGao/MoonDigest": {
   "days": 2,
@@ -1404,9 +1460,9 @@
   "last": "2026-11-30"
  },
  "Pilipala9919/MarcoMovie": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-27",
-  "last": "2026-11-29",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "Pilipala9919/MarcoTV": {
@@ -1416,9 +1472,9 @@
   "new_on": "2026-12-02"
  },
  "Predidit/Kazumi": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "ProletRevDicta/Prolet": {
   "days": 1,
@@ -1439,15 +1495,15 @@
   "new_on": "2026-11-24"
  },
  "RMvdesi/obsidian-prism": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
  },
  "RX-003/g1-multiline-research": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "RapidAI/RapidOCR": {
@@ -1462,9 +1518,9 @@
   "new_on": "2026-11-22"
  },
  "Ray-lea/Argus": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "RayrenSX/iPhoneMirror": {
   "days": 1,
@@ -1501,9 +1557,9 @@
   "last": "2026-11-30"
  },
  "Reukix/Reloc": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-27",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "Rhine-Music-Database/Rhine-Music-Database": {
@@ -1536,14 +1592,15 @@
   "new_on": "2026-12-02"
  },
  "RoutineMiku/apkstart": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "RuoJi6/ARTEX": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-20",
-  "last": "2026-11-27"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "SXP-Simon/Panache": {
   "days": 5,
@@ -1593,9 +1650,9 @@
   "new_on": "2026-11-23"
  },
  "Smart-Paocai/VioletToolBox": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-25",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-25"
  },
  "SoMarkAI/OXR": {
@@ -1668,9 +1725,9 @@
   "last": "2026-11-20"
  },
  "Sxuan-Coder/open-apex-drama": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-20",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "Sycun/CyberStrikeAI": {
@@ -1698,14 +1755,14 @@
   "new_on": "2026-12-05"
  },
  "TapXWorld/ChinaTextbook": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Tasihi89/vibe-learning": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-30",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "Tencent/AI-Infra-Guard": {
@@ -1720,22 +1777,22 @@
   "last": "2026-11-30"
  },
  "Tencent/WeKnora": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-21",
-  "last": "2026-11-28",
-  "new_on": "2026-11-21"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "Tencent/WePocketModel": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "TencentCloud/Octop": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-24",
-  "last": "2026-11-28",
-  "new_on": "2026-11-24"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "ThanatosXingYu/HGhub": {
   "days": 1,
@@ -1750,14 +1807,14 @@
   "new_on": "2026-12-05"
  },
  "Thysrael/Horizon": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Tianyu199509/DeskBox": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
  },
  "TiaraBasori/OpenCode2API": {
@@ -1766,15 +1823,21 @@
   "last": "2026-11-25",
   "new_on": "2026-11-25"
  },
+ "Timo8848/gesture-Christmas_tree-3d_with_photo": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "TixXin/Fuyu": {
   "days": 2,
   "first": "2026-11-20",
   "last": "2026-11-21"
  },
  "TomorrowX6/AliceHub": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "TooonyChen/finallyshell": {
@@ -1800,15 +1863,16 @@
   "last": "2026-11-30"
  },
  "VUILabsAI/Luna-Translator": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-27",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "VaneAi888/vane-gpt-image-skills": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-20",
-  "last": "2026-11-23"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "Vialibrex/FlClash": {
   "days": 2,
@@ -1817,9 +1881,9 @@
   "new_on": "2026-11-28"
  },
  "Vincentwei1021/video-shotcraft": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "WECENG/ticket-purchase": {
   "days": 3,
@@ -1828,9 +1892,9 @@
   "new_on": "2026-11-21"
  },
  "WNLUO/dsh-mobile-plugin": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-20",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "Wangnov/claude-app-mirror": {
@@ -1870,16 +1934,16 @@
   "new_on": "2026-11-28"
  },
  "WhiteBr1ck/agy-powertools": {
-  "days": 8,
+  "days": 9,
   "first": "2026-11-23",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-23"
  },
  "WhiteTowerAI/ohmygame": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-22",
-  "last": "2026-11-28",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "WilliamWang1721/LightBridge": {
   "days": 1,
@@ -1900,9 +1964,9 @@
   "new_on": "2026-12-05"
  },
  "Wow-CaiCai/Coda": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-28",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "XIU2/CloudflareSpeedTest": {
@@ -1917,9 +1981,9 @@
   "new_on": "2026-12-05"
  },
  "Xanerix/guoapp": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "XayahSuSuSu/Android-DataBackup": {
   "days": 4,
@@ -1934,9 +1998,9 @@
   "new_on": "2026-11-26"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "XiaochangXu/AVBox": {
   "days": 1,
@@ -2016,9 +2080,9 @@
   "new_on": "2026-12-01"
  },
  "Yuan1z0825/nature-skills": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "YunaiV/ruoyi-vue-pro": {
   "days": 5,
@@ -2050,14 +2114,14 @@
   "new_on": "2026-12-02"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "ZiChuanLan/freebie-radar": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "Zzz11042/assets-upload": {
   "days": 1,
@@ -2100,10 +2164,10 @@
   "new_on": "2026-11-29"
  },
  "agalwood/Motrix": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-22",
-  "last": "2026-11-27",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "aideui/aideui": {
   "days": 1,
@@ -2118,9 +2182,9 @@
   "new_on": "2026-12-01"
  },
  "aimod-cc/Agent2API": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-30",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "akiralereal/iptv": {
@@ -2136,9 +2200,9 @@
   "new_on": "2026-11-21"
  },
  "alchaincyf/huashu-art-motion": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "alchaincyf/huashu-design": {
   "days": 11,
@@ -2151,9 +2215,9 @@
   "last": "2026-11-25"
  },
  "alchaincyf/nuwa-skill": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "algerkong/AlgerMusicPlayer": {
   "days": 1,
@@ -2191,6 +2255,12 @@
   "last": "2026-12-05",
   "new_on": "2026-12-05"
  },
+ "andrewngcanton-gif/MCP-SuperAssistant-G": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "andyhuo520/digital-human-koubo": {
   "days": 1,
   "first": "2026-11-27",
@@ -2227,9 +2297,9 @@
   "new_on": "2026-12-02"
  },
  "antigravity-cn-community/Antigravity-Chinese-Localization": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "antvis/X6": {
   "days": 16,
@@ -2298,9 +2368,9 @@
   "last": "2026-12-04"
  },
  "awesome-dsh-plugin/awesome-dsh-plugin": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "babalae/better-genshin-impact": {
   "days": 1,
@@ -2321,9 +2391,9 @@
   "new_on": "2026-11-25"
  },
  "beautifulrem/forge-neo-remi": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-28",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "beiwocaishijia/gezhi-sheets": {
@@ -2349,9 +2419,9 @@
   "new_on": "2026-12-02"
  },
  "billion-token-one-task/Deepgraph": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-29",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-29"
  },
  "bitcloud-ai/Bittune": {
@@ -2367,9 +2437,9 @@
   "new_on": "2026-12-01"
  },
  "bojieli/ai-agent-book": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "bojieli/ai-infra-book": {
   "days": 1,
@@ -2406,6 +2476,12 @@
   "last": "2026-12-05",
   "new_on": "2026-12-01"
  },
+ "businiaoyo/paperfly-stage": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "byJoey/cfnew-panel": {
   "days": 1,
   "first": "2026-12-05",
@@ -2431,9 +2507,9 @@
   "new_on": "2026-12-05"
  },
  "ccch1mneyyy/dsh-Go": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "ccch1mneyyy/dsh-TUI": {
   "days": 2,
@@ -2533,9 +2609,9 @@
   "new_on": "2026-12-02"
  },
  "chthollyphile/folia-major": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "chu0119/Pojun": {
   "days": 1,
@@ -2574,14 +2650,14 @@
   "new_on": "2026-12-05"
  },
  "clash-verge-rev/clash-verge-rev": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "clashbk/clash": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-20",
-  "last": "2026-11-29"
+  "last": "2026-12-06"
  },
  "clashbk/clash-verge-rev": {
   "days": 2,
@@ -2602,9 +2678,10 @@
   "new_on": "2026-12-01"
  },
  "cmliu/edgetunnel": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-20",
-  "last": "2026-11-26"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "cncases/cases": {
   "days": 1,
@@ -2619,9 +2696,9 @@
   "new_on": "2026-12-01"
  },
  "concord-net/FlClash": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-30",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "continew-org/continew-admin": {
@@ -2740,9 +2817,9 @@
   "last": "2026-11-20"
  },
  "dataelement/dsh-desktop": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "datavane/tis": {
   "days": 1,
@@ -2757,9 +2834,9 @@
   "new_on": "2026-11-30"
  },
  "datawhalechina/hello-agents": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "datawhalechina/reasoning-kingdom": {
   "days": 3,
@@ -2814,9 +2891,9 @@
   "new_on": "2026-11-26"
  },
  "dimthink/PriceAI": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "dlsandy/Transub": {
   "days": 1,
@@ -2825,9 +2902,9 @@
   "new_on": "2026-12-02"
  },
  "dr-dumpling/PaperSearch": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-22",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-11-22"
  },
  "drdon1234/Hentai-Park": {
@@ -2847,9 +2924,9 @@
   "last": "2026-11-27"
  },
  "dsh-market/dsh-market": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "duoduoler-ops/Table-VideoSOP": {
   "days": 1,
@@ -2910,15 +2987,15 @@
   "new_on": "2026-12-05"
  },
  "elviscjn-cjn/antigravity-context-viewer": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "elysia395/dsh-wallpaper-engine": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "emergi-lab/anima": {
   "days": 1,
@@ -2944,6 +3021,12 @@
   "last": "2026-12-05",
   "new_on": "2026-12-01"
  },
+ "erduo1998-cell/agent-motion": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "escape9th/x-post-reader": {
   "days": 1,
   "first": "2026-12-05",
@@ -2951,9 +3034,9 @@
   "new_on": "2026-12-05"
  },
  "eternity4719/HowToLiveBetter": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "eternityspring/shuohao-skills": {
   "days": 5,
@@ -2996,9 +3079,9 @@
   "last": "2026-12-06"
  },
  "farion1231/cc-switch": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "fatdog-pro/image-ppt": {
   "days": 3,
@@ -3029,10 +3112,16 @@
   "first": "2026-11-18",
   "last": "2026-12-06"
  },
+ "florianjsun/google-one-multiline": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "flyhero/antumi": {
-  "days": 2,
+  "days": 3,
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "flyl1u/fly-island": {
@@ -3073,6 +3162,12 @@
   "days": 1,
   "first": "2026-11-20",
   "last": "2026-11-20"
+ },
+ "friendlyarm/Actions-FriendlyWrt": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "fsiaonma/elpis": {
   "days": 1,
@@ -3115,9 +3210,9 @@
   "new_on": "2026-12-05"
  },
  "garinasset/leak-check": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-26",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-26"
  },
  "garycaogan/gary-ai-live-avatar": {
@@ -3190,9 +3285,9 @@
   "last": "2026-11-22"
  },
  "grape-dev/grape": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
  },
  "gty5678/darkeye": {
@@ -3208,10 +3303,16 @@
   "new_on": "2026-11-21"
  },
  "gulucaptain/Best-Paper-Writing-Skill": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-24",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
+ },
+ "guohuiyuan/go-music-dl": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "gylive/google-ultra": {
   "days": 3,
@@ -3259,6 +3360,12 @@
   "last": "2026-12-04",
   "new_on": "2026-11-20"
  },
+ "hanydd/BilibiliSponsorBlock": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "haohao866/-usdt-otc-": {
   "days": 1,
   "first": "2026-11-22",
@@ -3278,15 +3385,15 @@
   "new_on": "2026-11-26"
  },
  "harry0703/MangoDisk": {
-  "days": 1,
+  "days": 2,
   "first": "2026-11-22",
-  "last": "2026-11-22",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "harry0703/MoneyPrinterTurbo": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "hatsunemiku-ai/google-one-tools": {
   "days": 1,
@@ -3295,9 +3402,9 @@
   "new_on": "2026-11-22"
  },
  "havenicec/google-qr-sms-helper": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "hebijunge/musicfree-plugins": {
@@ -3313,9 +3420,9 @@
   "new_on": "2026-11-24"
  },
  "hehonghui/awesome-english-ebooks": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "helloHub1212/dsh-windows-mcp": {
@@ -3323,6 +3430,12 @@
   "first": "2026-11-21",
   "last": "2026-11-30",
   "new_on": "2026-11-21"
+ },
+ "helloianneo/claude-code-handbook": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "helloianneo/ian-xhs-carousel": {
   "days": 1,
@@ -3365,9 +3478,9 @@
   "last": "2026-12-06"
  },
  "hmjz100/LinkSwift": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "hmmgotit/RuoCun": {
   "days": 1,
@@ -3412,9 +3525,9 @@
   "new_on": "2026-11-23"
  },
  "huaotem-bot/GeZi-downloader": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "huarunwin/huarunwin": {
   "days": 2,
@@ -3428,20 +3541,20 @@
   "last": "2026-12-06"
  },
  "hugohe3/ppt-master": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "huilang-me/CF-Server-Monitor": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-22",
-  "last": "2026-11-23",
-  "new_on": "2026-11-22"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "huladabang/luci-theme-maofan": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "hunmer/aboutme-pets": {
@@ -3460,6 +3573,12 @@
   "days": 7,
   "first": "2026-11-20",
   "last": "2026-11-29"
+ },
+ "hwdsl2/wireguard-install": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "hxwd94666/NTE-Drive-Calculator": {
   "days": 1,
@@ -3485,9 +3604,9 @@
   "new_on": "2026-11-22"
  },
  "iffiX/neutrino": {
-  "days": 2,
+  "days": 3,
   "first": "2026-12-01",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "ihou/DiffCode": {
@@ -3589,6 +3708,12 @@
   "last": "2026-12-02",
   "new_on": "2026-12-02"
  },
+ "jaywcjlove/golang-tutorial": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "jaywcjlove/key-clicker": {
   "days": 1,
   "first": "2026-11-27",
@@ -3606,6 +3731,12 @@
   "first": "2026-12-01",
   "last": "2026-12-01",
   "new_on": "2026-12-01"
+ },
+ "jbiaojerry/ebook-treasure-chest": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "jdnei/JiChangTuiJian": {
   "days": 1,
@@ -3629,9 +3760,9 @@
   "last": "2026-11-19"
  },
  "jhaizhou-ops/S2Arm": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-20",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "jianghao-jianghao-jianghao/newHoldem": {
@@ -3657,9 +3788,9 @@
   "last": "2026-11-19"
  },
  "jingyaogong/minimind": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "jitwxs/163MusicLyrics": {
   "days": 16,
@@ -3760,9 +3891,9 @@
   "new_on": "2026-12-01"
  },
  "kingcharleslzy-ai/dsh-purge": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "kingcharleslzy-ai/sentetrader": {
   "days": 1,
@@ -3830,9 +3961,9 @@
   "new_on": "2026-11-28"
  },
  "kunkundi/crossdesk": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "kunkundi/crossdesk-server": {
   "days": 1,
@@ -3846,10 +3977,16 @@
   "last": "2026-11-27",
   "new_on": "2026-11-27"
  },
+ "l0K1ngg/how-to-train-your-gpt-zh": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "l0ng-ai/openidea": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "langbot-app/LangBot": {
   "days": 18,
@@ -3875,9 +4012,9 @@
   "new_on": "2026-12-02"
  },
  "laoma528/awesome-zhuiju-free": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "larashero3-dotcom/lieflat-less-ai-tone": {
   "days": 9,
@@ -3885,14 +4022,14 @@
   "last": "2026-11-30"
  },
  "lbjlaq/Antigravity-Manager": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "ldjx7/multi-agent-account-manager": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-27",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "lemomo-ai/lemo-animi": {
@@ -3902,15 +4039,21 @@
   "new_on": "2026-12-02"
  },
  "lemomo-ai/lemo-opuscar": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "lemomo-ai/lemo-wake": {
   "days": 1,
   "first": "2026-12-02",
   "last": "2026-12-02",
   "new_on": "2026-12-02"
+ },
+ "lengsukq/OpalDesk": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "lhlGitHub/threejs-architecture-effects": {
   "days": 1,
@@ -3959,6 +4102,12 @@
   "first": "2026-11-20",
   "last": "2026-11-30"
  },
+ "lijin-THU/notes-machine-learning": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "lilinji/English": {
   "days": 3,
   "first": "2026-11-23",
@@ -3972,15 +4121,15 @@
   "new_on": "2026-12-05"
  },
  "linjiejim/ohmwork": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-28",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "linshenkx/prompt-optimizer": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "lionsoul2014/ip2region": {
@@ -4106,9 +4255,9 @@
   "new_on": "2026-12-01"
  },
  "maboloshi/github-chinese": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "madong-code/workflow-engine": {
   "days": 1,
@@ -4152,9 +4301,9 @@
   "last": "2026-12-06"
  },
  "margbug01/MyDouyin": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-01",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-12-01"
  },
  "margbug01/MySpotify": {
@@ -4176,9 +4325,9 @@
   "new_on": "2026-12-02"
  },
  "mdiri-ai/SoduWork": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "mengangs/ipadn": {
   "days": 5,
@@ -4227,16 +4376,28 @@
   "last": "2026-11-30",
   "new_on": "2026-11-30"
  },
+ "mmdoctor/google-pro-helper": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "mmparko/dsh-purge": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "modelflare-ai/AnyModelBot": {
   "days": 4,
   "first": "2026-11-21",
   "last": "2026-11-30",
   "new_on": "2026-11-21"
+ },
+ "moesnow/March7thAssistant": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "mofan6/Moect": {
   "days": 1,
@@ -4275,9 +4436,9 @@
   "new_on": "2026-12-05"
  },
  "n0de-sudo/Perfect-Rules": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-28",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "netchx/netch": {
@@ -4299,10 +4460,10 @@
   "new_on": "2026-11-25"
  },
  "nickrunning/wechat-selkies": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-24",
-  "last": "2026-11-27",
-  "new_on": "2026-11-24"
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
  },
  "nicocart/snug-win": {
   "days": 2,
@@ -4370,9 +4531,9 @@
   "new_on": "2026-12-05"
  },
  "nya-owo/cloudy": {
-  "days": 2,
+  "days": 3,
   "first": "2026-12-02",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-02"
  },
  "nzy517/maimai-people-connect": {
@@ -4439,6 +4600,12 @@
   "last": "2026-12-05",
   "new_on": "2026-12-01"
  },
+ "onekb/OpenUU": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "op7418/Humanizer-zh": {
   "days": 10,
   "first": "2026-11-20",
@@ -4487,9 +4654,9 @@
   "new_on": "2026-12-05"
  },
  "openJiuwen-ai/agent-security": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "openJiuwen-ai/jiuwenswarm": {
@@ -4505,9 +4672,9 @@
   "new_on": "2026-11-24"
  },
  "openfilm/openfilm": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "openvetta/open-vetta": {
   "days": 1,
@@ -4546,15 +4713,15 @@
   "new_on": "2026-11-29"
  },
  "pdone/lx-music-source": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "pengchujin/aerial-tv": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "pixelaigc/ComfyUI-MiniMax-H3-Workflow": {
   "days": 1,
@@ -4615,9 +4782,9 @@
   "new_on": "2026-12-01"
  },
  "qianyiai/KuroCat": {
-  "days": 4,
+  "days": 5,
   "first": "2026-11-27",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "qianyiai/kurocat": {
@@ -4659,9 +4826,9 @@
   "new_on": "2026-11-24"
  },
  "qybaihe/bla": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "qyinter/yuanshenlink": {
@@ -4717,9 +4884,9 @@
   "new_on": "2026-12-05"
  },
  "s1dashu/quiet-md": {
-  "days": 7,
+  "days": 8,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "samni728/edgetts-cloudflare-workers-webui": {
@@ -4728,6 +4895,12 @@
   "last": "2026-11-28",
   "new_on": "2026-11-28"
  },
+ "sdli1995/dlssg_for_sm86": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "sdvch/tongjiang-lab": {
   "days": 1,
   "first": "2026-11-26",
@@ -4735,9 +4908,9 @@
   "new_on": "2026-11-26"
  },
  "setube/github-chinese": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-27",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-27"
  },
  "shadow1ng/fscan": {
@@ -4786,6 +4959,12 @@
   "last": "2026-11-28",
   "new_on": "2026-11-28"
  },
+ "shy3130/tick-stock-panel": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "simonlin1212/Vibe-Research": {
   "days": 1,
   "first": "2026-11-29",
@@ -4828,9 +5007,9 @@
   "new_on": "2026-11-25"
  },
  "sol1560/Captae": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-29",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-29"
  },
  "soybeanjs/soybean-admin": {
@@ -4863,9 +5042,9 @@
   "new_on": "2026-11-21"
  },
  "sui1559/Copycopy": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "sun168567/cc-desk-tunnel": {
@@ -4915,9 +5094,9 @@
   "last": "2026-11-30"
  },
  "t8y2/motty": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "tgai521/g1-acq-plus": {
@@ -4981,15 +5160,15 @@
   "new_on": "2026-11-28"
  },
  "tiann/KernelSU": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-22",
-  "last": "2026-11-29",
+  "last": "2026-12-06",
   "new_on": "2026-11-22"
  },
  "tidain/YunX-Desktop": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "timqian/chinese-independent-blogs": {
   "days": 16,
@@ -5003,6 +5182,12 @@
   "last": "2026-11-22",
   "new_on": "2026-11-22"
  },
+ "tomatoparkdao/omniailab-ai-director": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "ttyineworld/yu-apple": {
   "days": 2,
   "first": "2026-11-25",
@@ -5010,15 +5195,15 @@
   "new_on": "2026-11-25"
  },
  "tw93/Mole": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "twobirdsfly/Hentai-Park": {
-  "days": 3,
+  "days": 4,
   "first": "2026-11-28",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-28"
  },
  "txga01Lwz/shendeng": {
@@ -5091,9 +5276,9 @@
   "last": "2026-11-30"
  },
  "walkinglabs/learn-harness-engineering": {
-  "days": 8,
+  "days": 9,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "wangbingnan136/agy-max": {
@@ -5132,15 +5317,15 @@
   "new_on": "2026-12-01"
  },
  "wangzan101/Mika": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "wanshuiyin/Auto-claude-code-research-in-sleep": {
-  "days": 5,
+  "days": 6,
   "first": "2026-11-24",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-24"
  },
  "waooAI/waoowaoo": {
@@ -5242,6 +5427,12 @@
   "last": "2026-11-24",
   "new_on": "2026-11-24"
  },
+ "wy51ai/edulab": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "wycocoyu/agy-context-dashboard": {
   "days": 3,
   "first": "2026-12-01",
@@ -5293,6 +5484,12 @@
   "first": "2026-11-18",
   "last": "2026-12-06"
  },
+ "xiaolai/the-craft-of-selfteaching": {
+  "days": 1,
+  "first": "2026-12-06",
+  "last": "2026-12-06",
+  "new_on": "2026-12-06"
+ },
  "xiaolincoder/CS-Base": {
   "days": 18,
   "first": "2026-11-18",
@@ -5315,14 +5512,14 @@
   "new_on": "2026-11-27"
  },
  "xmwengxing/CFPilot": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "xmz28/CarWithin": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-22",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-22"
  },
  "xmz7891/XMF-flash-tool": {
@@ -5361,9 +5558,9 @@
   "new_on": "2026-11-29"
  },
  "xuliang2024/wechat-notify-agent": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "xushengfeng/eSearch": {
@@ -5394,9 +5591,9 @@
   "last": "2026-11-27"
  },
  "yangbin1322/hongguo-player": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "yangzongzhuan/RuoYi-Vue": {
   "days": 1,
@@ -5410,9 +5607,9 @@
   "last": "2026-11-30"
  },
  "yetone/magpie": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "yinchengnuo/templateWxappUniapp": {
   "days": 1,
@@ -5439,9 +5636,9 @@
   "new_on": "2026-12-01"
  },
  "youhunwl/TVAPP": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "youshen2/MeloX": {
   "days": 2,
@@ -5462,9 +5659,9 @@
   "new_on": "2026-12-01"
  },
  "yuan278501381/Tools3000": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "yuaotian/antigravity-proxy": {
@@ -5616,9 +5813,9 @@
   "new_on": "2026-12-02"
  },
  "zhaoxuya520/reverse-skill": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-20",
-  "last": "2026-11-29"
+  "last": "2026-12-06"
  },
  "zhaoyang51/vpn-tizi-fanqiang": {
   "days": 1,
@@ -5632,15 +5829,15 @@
   "last": "2026-12-06"
  },
  "zheznanohana/nekodrop": {
-  "days": 2,
+  "days": 3,
   "first": "2026-11-30",
-  "last": "2026-12-01",
+  "last": "2026-12-06",
   "new_on": "2026-11-30"
  },
  "zhishile/codex-auth-helper": {
-  "days": 6,
+  "days": 7,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "zhiwendesign/comfyui-kktools": {
   "days": 3,
@@ -5655,9 +5852,9 @@
   "new_on": "2026-12-01"
  },
  "zhouxiaoka/autoclip": {
-  "days": 11,
+  "days": 12,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "zhuyansen/awesome-ai-reverse-engineering": {
   "days": 1,
@@ -5666,9 +5863,9 @@
   "new_on": "2026-12-02"
  },
  "zhuyansen/awesome-claude-video-skills": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-20",
-  "last": "2026-11-30"
+  "last": "2026-12-06"
  },
  "zimingttkx/AI-Practices": {
   "days": 1,
@@ -5730,15 +5927,15 @@
   "new_on": "2026-12-02"
  },
  "zxsos/HGhubX": {
-  "days": 10,
+  "days": 11,
   "first": "2026-11-21",
-  "last": "2026-11-30",
+  "last": "2026-12-06",
   "new_on": "2026-11-21"
  },
  "zyfzsi/NinebotDash": {
-  "days": 1,
+  "days": 2,
   "first": "2026-12-05",
-  "last": "2026-12-05",
+  "last": "2026-12-06",
   "new_on": "2026-12-05"
  },
  "zzquant/zzshare": {
