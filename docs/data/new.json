@@ -525,7 +525,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 507
+  "seconds": 507,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -560,6 +561,23 @@
    "batch": false,
    "is_new": false,
    "days": 19
+  },
+  {
+   "repo": "zxsos/HGhubX",
+   "url": "https://github.com/zxsos/HGhubX",
+   "desc": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
+   "language": "TypeScript",
+   "lang_color": "#3178c6",
+   "stars": 6561,
+   "forks": 3266,
+   "period_stars": 6561,
+   "created": "2026-11-09",
+   "age_days": 27.6,
+   "per_day": 237.8,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 13
   },
   {
    "repo": "Eynnzerr/TelemetryCleaner",
@@ -3449,6 +3467,23 @@
    "batch": false,
    "is_new": false,
    "days": 7
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 266,
+   "forks": 12,
+   "period_stars": 266,
+   "created": "2026-11-25",
+   "age_days": 12.0,
+   "per_day": 22.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 3
   },
   {
    "repo": "LIUFelix2004/dsh-workbuddy",
