@@ -350,7 +350,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 347
+  "seconds": 347,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -2945,6 +2946,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 7
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 305,
+   "forks": 14,
+   "period_stars": 305,
+   "created": "2026-11-25",
+   "age_days": 15.3,
+   "per_day": 19.9,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 6
   },
   {
    "repo": "brady2037/hghub-plugin",
