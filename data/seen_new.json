@@ -2219,6 +2219,12 @@
   "last": "2026-11-24",
   "new_on": "2026-11-21"
  },
+ "QwenLM/Qwen-SVG": {
+  "days": 1,
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "new_on": "2026-12-11"
+ },
  "QxTeak/bdFun": {
   "days": 15,
   "first": "2026-11-18",
@@ -5279,9 +5285,9 @@
   "new_on": "2026-11-25"
  },
  "kelsoz/Folio-Flow": {
-  "days": 6,
+  "days": 7,
   "first": "2026-12-05",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "new_on": "2026-12-05"
  },
  "keoyyo85/FoundPhone-Studio": {

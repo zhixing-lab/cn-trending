@@ -338,7 +338,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 665
+  "seconds": 665,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -620,6 +621,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 12
+  },
+  {
+   "repo": "QwenLM/Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "desc": "",
+   "language": "",
+   "lang_color": "",
+   "stars": 2278,
+   "forks": 75,
+   "period_stars": 2278,
+   "created": "2026-12-08",
+   "age_days": 3.0,
+   "per_day": 767.7,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
   },
   {
    "repo": "Misakago/langcore-live2d-studio",
@@ -2772,6 +2790,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 15
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 317,
+   "forks": 14,
+   "period_stars": 317,
+   "created": "2026-11-25",
+   "age_days": 16.4,
+   "per_day": 19.3,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 7
   },
   {
    "repo": "wanghcongcong-lulu/MacDock",
