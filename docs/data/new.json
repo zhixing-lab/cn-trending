@@ -153,7 +153,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 514
+  "seconds": 514,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1741,6 +1742,23 @@
    "days": 27
   },
   {
+   "repo": "vanwayplus/open_solved_jepa",
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "desc": "",
+   "language": "Python",
+   "lang_color": "#3572A5",
+   "stars": 448,
+   "forks": 74,
+   "period_stars": 448,
+   "created": "2026-12-14",
+   "age_days": 1.2,
+   "per_day": 364.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
+  },
+  {
    "repo": "byJoey/cfnew-node",
    "url": "https://github.com/byJoey/cfnew-node",
    "desc": "用 Node.js 跑的 VLESS 节点，能部署到 Enzonic Deploy 这类免费 PaaS，订阅和优选沿用 CFnew",
@@ -2215,6 +2233,23 @@
    "batch": false,
    "is_new": false,
    "days": 17
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 362,
+   "forks": 15,
+   "period_stars": 362,
+   "created": "2026-11-25",
+   "age_days": 20.6,
+   "per_day": 17.6,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 11
   },
   {
    "repo": "bubugx/lumo",
