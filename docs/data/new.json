@@ -848,7 +848,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 739
+  "seconds": 739,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1507,6 +1508,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 24
+  },
+  {
+   "repo": "pibotspace/PiBot",
+   "url": "https://github.com/pibotspace/PiBot",
+   "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+   "language": "TypeScript",
+   "lang_color": "#3178c6",
+   "stars": 992,
+   "forks": 149,
+   "period_stars": 992,
+   "created": "2026-11-21",
+   "age_days": 25.3,
+   "per_day": 39.3,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
   },
   {
    "repo": "zhenbai123/GPT-code-video-skills",
@@ -2832,6 +2850,23 @@
    "batch": false,
    "is_new": false,
    "days": 18
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 367,
+   "forks": 15,
+   "period_stars": 367,
+   "created": "2026-11-25",
+   "age_days": 21.4,
+   "per_day": 17.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 12
   },
   {
    "repo": "123huaiyy/LiveContainer-Ultimate",

@@ -5789,9 +5789,9 @@
   "new_on": "2026-12-15"
  },
  "kelsoz/Folio-Flow": {
-  "days": 11,
+  "days": 12,
   "first": "2026-12-05",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "new_on": "2026-12-05"
  },
  "ken-0819/NRFR-Pro": {
@@ -7190,6 +7190,12 @@
   "first": "2026-11-19",
   "last": "2026-11-25",
   "new_on": "2026-11-19"
+ },
+ "pibotspace/PiBot": {
+  "days": 1,
+  "first": "2026-12-16",
+  "last": "2026-12-16",
+  "new_on": "2026-12-16"
  },
  "pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow": {
   "days": 16,
