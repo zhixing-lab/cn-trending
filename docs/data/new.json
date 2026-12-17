@@ -143,7 +143,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 417
+  "seconds": 417,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -2061,6 +2062,23 @@
    "batch": false,
    "is_new": false,
    "days": 11
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 369,
+   "forks": 15,
+   "period_stars": 369,
+   "created": "2026-11-25",
+   "age_days": 22.0,
+   "per_day": 16.8,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 13
   },
   {
    "repo": "AmajinXLab/gemini-pc-agent",
@@ -4564,6 +4582,23 @@
    "batch": false,
    "is_new": false,
    "days": 4
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 181,
+   "forks": 44,
+   "period_stars": 181,
+   "created": "2026-12-15",
+   "age_days": 1.9,
+   "per_day": 92.9,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
   },
   {
    "repo": "10291124jcjc-dotcom/guiji-storybook-english",
