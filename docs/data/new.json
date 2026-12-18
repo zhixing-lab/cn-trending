@@ -167,7 +167,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 530
+  "seconds": 530,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -2088,6 +2089,23 @@
    "days": 20
   },
   {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 375,
+   "forks": 15,
+   "period_stars": 375,
+   "created": "2026-11-25",
+   "age_days": 22.9,
+   "per_day": 16.4,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 14
+  },
+  {
    "repo": "crispens/fanqiecli",
    "url": "https://github.com/crispens/fanqiecli",
    "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
@@ -2819,6 +2837,23 @@
    "batch": false,
    "is_new": false,
    "days": 16
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 281,
+   "forks": 70,
+   "period_stars": 281,
+   "created": "2026-12-15",
+   "age_days": 2.8,
+   "per_day": 98.7,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 2
   },
   {
    "repo": "tanzhiping01/CarMode",
