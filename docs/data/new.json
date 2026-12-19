@@ -133,7 +133,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 496
+  "seconds": 496,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -2088,6 +2089,23 @@
    "days": 21
   },
   {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 383,
+   "forks": 15,
+   "period_stars": 383,
+   "created": "2026-11-25",
+   "age_days": 23.9,
+   "per_day": 16.0,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 15
+  },
+  {
    "repo": "leejy2006/plumb",
    "url": "https://github.com/leejy2006/plumb",
    "desc": "Robot capture data acceptance: 15 dependency-free checks for ego / UMI / teleop packs. Catches quantized timestamps, duplicated camera streams, missing calibration. Python stdlib only, CI-friendly.机器人采集数据的交付验收：15 项零依赖检查。专抓\"看起来完整、其实不能用\"的包——时间戳量化、video.mp4 只是 cam0 的副本、缺标定、manifest 缺失。Python 标准库，可接 CI。",
@@ -2135,6 +2153,23 @@
    "batch": false,
    "is_new": false,
    "days": 21
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 376,
+   "forks": 93,
+   "period_stars": 376,
+   "created": "2026-12-15",
+   "age_days": 3.8,
+   "per_day": 97.8,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 3
   },
   {
    "repo": "lonely-dance-lab/viral-topic-distill",
