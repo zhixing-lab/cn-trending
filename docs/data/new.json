@@ -158,7 +158,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 431
+  "seconds": 431,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1636,6 +1637,23 @@
    "days": 20
   },
   {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 473,
+   "forks": 124,
+   "period_stars": 473,
+   "created": "2026-12-15",
+   "age_days": 5.8,
+   "per_day": 81.5,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 5
+  },
+  {
    "repo": "lonely-dance-lab/viral-topic-distill",
    "url": "https://github.com/lonely-dance-lab/viral-topic-distill",
    "desc": "找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com",
@@ -1979,6 +1997,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 12
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 398,
+   "forks": 17,
+   "period_stars": 398,
+   "created": "2026-11-25",
+   "age_days": 25.8,
+   "per_day": 15.4,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 17
   },
   {
    "repo": "wanghcongcong-lulu/MacDock",
