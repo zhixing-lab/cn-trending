@@ -166,7 +166,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 785
+  "seconds": 785,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1449,6 +1450,23 @@
    "days": 4
   },
   {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 619,
+   "forks": 150,
+   "period_stars": 619,
+   "created": "2026-12-15",
+   "age_days": 7.9,
+   "per_day": 78.5,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 7
+  },
+  {
    "repo": "Dgkncn/google-qr-sms-auto-helper",
    "url": "https://github.com/Dgkncn/google-qr-sms-auto-helper",
    "desc": "一键全自动将 Google 桌面端强制跨设备扫码验证降级并自动弹出短信手机号输入框 (Based on havenicec/google-qr-sms-helper)",
@@ -2050,6 +2068,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 16
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 413,
+   "forks": 20,
+   "period_stars": 413,
+   "created": "2026-11-25",
+   "age_days": 27.9,
+   "per_day": 14.8,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 19
   },
   {
    "repo": "RyoShiori/RecognizeMe",
