@@ -129,7 +129,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 445
+  "seconds": 445,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1330,6 +1331,23 @@
    "days": 21
   },
   {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 674,
+   "forks": 171,
+   "period_stars": 674,
+   "created": "2026-12-15",
+   "age_days": 8.9,
+   "per_day": 75.9,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 8
+  },
+  {
    "repo": "ycnaFancy/dshlauncher",
    "url": "https://github.com/ycnaFancy/dshlauncher",
    "desc": "",
@@ -2028,6 +2046,23 @@
    "batch": false,
    "is_new": false,
    "days": 14
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 417,
+   "forks": 20,
+   "period_stars": 417,
+   "created": "2026-11-25",
+   "age_days": 28.9,
+   "per_day": 14.4,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 20
   },
   {
    "repo": "RyoShiori/RecognizeMe",
