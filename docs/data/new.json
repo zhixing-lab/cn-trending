@@ -95,7 +95,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 823
+  "seconds": 823,
+  "readme_added": 2
  },
  "repos": [
   {
@@ -1215,6 +1216,23 @@
    "days": 3
   },
   {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 711,
+   "forks": 180,
+   "period_stars": 711,
+   "created": "2026-12-15",
+   "age_days": 9.9,
+   "per_day": 72.1,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 9
+  },
+  {
    "repo": "starixs/StarDive",
    "url": "https://github.com/starixs/StarDive",
    "desc": "用中文语音控制 Mac 和 Windows。StarDive 基于字节跳动 Seed 和阿里通义千问，优化了中文语音识别、屏幕理解与桌面操作。你可以让它指出按钮、预演步骤，也可以授权它帮你点击和输入。源自 Freefall，对标 OpenAI Skydive。Mandarin voice control for macOS and Windows. 源码公开，新增部分限非商用。",
@@ -1995,6 +2013,23 @@
    "batch": false,
    "is_new": false,
    "days": 9
+  },
+  {
+   "repo": "kelsoz/Folio-Flow",
+   "url": "https://github.com/kelsoz/Folio-Flow",
+   "desc": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
+   "language": "Rust",
+   "lang_color": "#dea584",
+   "stars": 423,
+   "forks": 20,
+   "period_stars": 423,
+   "created": "2026-11-25",
+   "age_days": 29.9,
+   "per_day": 14.1,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 21
   },
   {
    "repo": "lifan-builds/poe2brain",
