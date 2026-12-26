@@ -85,7 +85,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 480
+  "seconds": 480,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -1154,6 +1155,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 20
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 740,
+   "forks": 187,
+   "period_stars": 740,
+   "created": "2026-12-15",
+   "age_days": 10.9,
+   "per_day": 68.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 10
   },
   {
    "repo": "ycnaFancy/dshlauncher",
