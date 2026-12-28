@@ -87,7 +87,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 443
+  "seconds": 443,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -1106,6 +1107,23 @@
    "batch": false,
    "is_new": false,
    "days": 14
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 806,
+   "forks": 191,
+   "period_stars": 806,
+   "created": "2026-12-15",
+   "age_days": 12.8,
+   "per_day": 62.8,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 12
   },
   {
    "repo": "panxxpan/Tela-H3-Studio",
