@@ -86,7 +86,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 536
+  "seconds": 536,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -1006,6 +1007,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 12
+  },
+  {
+   "repo": "Valen-Team/open-skydive",
+   "url": "https://github.com/Valen-Team/open-skydive",
+   "desc": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 853,
+   "forks": 204,
+   "period_stars": 853,
+   "created": "2026-12-15",
+   "age_days": 14.0,
+   "per_day": 60.9,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 13
   },
   {
    "repo": "l0K1ngg/how-to-train-your-gpt-zh",
