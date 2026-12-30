@@ -124,7 +124,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 648
+  "seconds": 648,
+  "readme_added": 3
  },
  "repos": [
   {
@@ -2003,6 +2004,23 @@
    "batch": false,
    "is_new": false,
    "days": 7
+  },
+  {
+   "repo": "paipiange2/easygame",
+   "url": "https://github.com/paipiange2/easygame",
+   "desc": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
+   "language": "JavaScript",
+   "lang_color": "#f1e05a",
+   "stars": 440,
+   "forks": 59,
+   "period_stars": 440,
+   "created": "2026-12-26",
+   "age_days": 3.9,
+   "per_day": 113.9,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
   },
   {
    "repo": "Aurum807/mi-hyperconnect-lite",
@@ -4520,6 +4538,23 @@
    "days": 12
   },
   {
+   "repo": "kevinzhow/mili-tts",
+   "url": "https://github.com/kevinzhow/mili-tts",
+   "desc": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+   "language": "Python",
+   "lang_color": "#3572A5",
+   "stars": 226,
+   "forks": 9,
+   "period_stars": 226,
+   "created": "2026-12-28",
+   "age_days": 1.8,
+   "per_day": 125.6,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
+  },
+  {
    "repo": "Somiona/OpenVibeModel",
    "url": "https://github.com/Somiona/OpenVibeModel",
    "desc": "OH MY MODELLING! Quad-mesh character modeling skills for AI Coding Agents (Claude Code, Codex, Cursor, etc.). Install via npx skills. Work with Blender.",
@@ -6455,6 +6490,23 @@
    "batch": false,
    "is_new": false,
    "days": 2
+  },
+  {
+   "repo": "beidouchangxi/BBLL-Revive",
+   "url": "https://github.com/beidouchangxi/BBLL-Revive",
+   "desc": "A third-party Bilibili client for Android TV",
+   "language": "Kotlin",
+   "lang_color": "#A97BFF",
+   "stars": 154,
+   "forks": 12,
+   "period_stars": 154,
+   "created": "2026-12-23",
+   "age_days": 7.0,
+   "per_day": 22.0,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": true,
+   "days": 1
   },
   {
    "repo": "Uki1206/muse-desk",
