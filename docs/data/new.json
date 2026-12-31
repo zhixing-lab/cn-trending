@@ -343,7 +343,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 757
+  "seconds": 757,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -5675,6 +5676,23 @@
    "batch": false,
    "is_new": false,
    "days": 3
+  },
+  {
+   "repo": "beidouchangxi/BBLL-Revive",
+   "url": "https://github.com/beidouchangxi/BBLL-Revive",
+   "desc": "A third-party Bilibili client for Android TV",
+   "language": "Kotlin",
+   "lang_color": "#A97BFF",
+   "stars": 178,
+   "forks": 15,
+   "period_stars": 178,
+   "created": "2026-12-23",
+   "age_days": 8.0,
+   "per_day": 22.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 2
   },
   {
    "repo": "Grit-Feng/whale-local",
