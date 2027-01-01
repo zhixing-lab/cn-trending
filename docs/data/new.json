@@ -165,7 +165,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 583
+  "seconds": 583,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -5419,6 +5420,23 @@
    "readme_zh": true,
    "is_new": false,
    "days": 6
+  },
+  {
+   "repo": "beidouchangxi/BBLL-Revive",
+   "url": "https://github.com/beidouchangxi/BBLL-Revive",
+   "desc": "A third-party Bilibili client for Android TV",
+   "language": "Kotlin",
+   "lang_color": "#A97BFF",
+   "stars": 191,
+   "forks": 15,
+   "period_stars": 191,
+   "created": "2026-12-23",
+   "age_days": 9.0,
+   "per_day": 21.2,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 3
   },
   {
    "repo": "awesdfr/gpt-automation",
