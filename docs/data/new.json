@@ -104,7 +104,8 @@
    "pending": 0,
    "stopped": ""
   },
-  "seconds": 445
+  "seconds": 445,
+  "readme_added": 1
  },
  "repos": [
   {
@@ -5080,6 +5081,23 @@
    "batch": false,
    "is_new": false,
    "days": 20
+  },
+  {
+   "repo": "beidouchangxi/BBLL-Revive",
+   "url": "https://github.com/beidouchangxi/BBLL-Revive",
+   "desc": "A third-party Bilibili client for Android TV",
+   "language": "Kotlin",
+   "lang_color": "#A97BFF",
+   "stars": 210,
+   "forks": 18,
+   "period_stars": 210,
+   "created": "2026-12-23",
+   "age_days": 10.0,
+   "per_day": 21.0,
+   "batch": false,
+   "readme_zh": true,
+   "is_new": false,
+   "days": 4
   },
   {
    "repo": "hwl931674931/wardrobe",
